@@ -2,12 +2,11 @@
   "name": "mageplaza/module-two-factor-authentication",
   "description": "Magento 2 Two Factors Authentication Extension",
   "require": {
-    "mageplaza/module-core": "^1.5.12",
-    "sinergi/browser-detector": "*",
+    "mageplaza/module-core": "^1.6.2",
     "sonata-project/google-authenticator": "^2.3.0"
   },
   "type": "magento2-module",
-  "version": "4.0.5",
+  "version": "4.0.6",
   "license": "proprietary",
   "authors": [
     {
